@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astrology Insights</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>✨ Astrology Insights ✨</h1>
+        <p class="subtitle">Discover your zodiac personality!</p>
+
+        <form id="astroForm">
+
+            <label>First Name:</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>Surname:</label>
+            <input type="text" id="surname" placeholder="Enter your surname" required>
+
+            <label>Date of Birth (Day):</label>
+            <input type="number" id="day" min="1" max="31" placeholder="Day" required>
+
+            <label>Month:</label>
+            <input type="number" id="month" min="1" max="12" placeholder="Month" required>
+
+            <label>Year:</label>
+            <input type="number" id="year" min="1900" max="2026" placeholder="Year" required>
+
+            <button type="submit">Get Insights ✨</button>
+
+        </form>
+
+        <div class="result" id="result"></div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
