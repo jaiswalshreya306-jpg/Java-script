@@ -1,0 +1,36 @@
+
+
+body {
+    background-color: black;
+    color: white;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.circle {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    animation: grow 5s forwards;
+}
+
+@keyframes grow {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+        font-size: 10px;
+    }
+
+    100% {
+        transform: translate(-50%, -50%) scale(3);
+        opacity: 0;
+        font-size: 40px;
+    }
+}
